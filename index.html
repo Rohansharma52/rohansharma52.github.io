@@ -12,7 +12,7 @@
 <meta property="og:description" content="LLM routing for Hinglish, drone computer vision, AWS Certified ×2.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070a'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%23ff8a1f'%3ERS%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rohan Sharma","jobTitle":"AI/ML Engineer","alumniOf":"KIET Group of Institutions","address":{"@type":"PostalAddress","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"sameAs":["https://github.com/Rohansharma52","https://www.linkedin.com/in/rohan-sharma-60358a2b6","https://www.kaggle.com/rohansharma1576165"],"knowsAbout":["Machine Learning","LLM routing","Computer Vision","AWS"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rohan Sharma","jobTitle":"AI/ML Engineer","alumniOf":"KIET Group of Institutions","address":{"@type":"PostalAddress","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"sameAs":["https://github.com/Rohansharma52","https://www.linkedin.com/in/rohan-sharma-profile","https://www.kaggle.com/rohansharma1576165"],"knowsAbout":["Machine Learning","LLM routing","Computer Vision","AWS"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -567,7 +567,7 @@ footer nav a:hover{color:var(--ink)}
     <ol>
       <li class="cap"><span class="n">01</span><h3>LLM routing &amp; evaluation</h3><p>Deciding which model answers which query, and proving it with benchmarks, LLM-as-judge scoring and agreement checks.</p><span class="arrow">→</span></li>
       <li class="cap"><span class="n">02</span><h3>Computer vision for drones</h3><p>Aerial detection of potholes, traffic and waterlogging — built during a paid internship at a drone company, with sensors and field testing.</p><span class="arrow">→</span></li>
-      <li class="cap"><span class="n">03</span><h3>Machine learning pipelines</h3><p>End-to-end ML in Python: preprocessing, training and prediction — from crop recommendation to RAG-based fact-checking.</p><span class="arrow">→</span></li>
+      <li class="cap"><span class="n">03</span><h3>Machine learning pipelines</h3><p>End-to-end ML in Python: preprocessing, training and prediction — from YOLO object detection to RAG-based fact-checking.</p><span class="arrow">→</span></li>
       <li class="cap"><span class="n">04</span><h3>Cloud architecture on AWS</h3><p>AWS Certified Solutions Architect and Cloud Practitioner: deployments that are reliable, observable and priced sensibly.</p><span class="arrow">→</span></li>
       <li class="cap"><span class="n">05</span><h3>Backend &amp; web</h3><p>REST APIs, backend support and site restructuring — shipped in an internship and freelance work, with Git and CI/CD habits.</p><span class="arrow">→</span></li>
     </ol>
@@ -730,7 +730,25 @@ footer nav a:hover{color:var(--ink)}
     <h2>Other projects</h2>
     <div class="grid pgrid">
       <article class="card pc">
-        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2M8.5 11l1.8 1.8L14 9"/></svg></span><span class="pc-no">01</span></div>
+        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.6 3 8.4 7 10 4-1.6 7-5.4 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="pc-no">01</span></div>
+        <span class="kind">LLM security · Solo build</span>
+        <h3>AgentShield</h3>
+        <p>An action firewall for AI agents that blocks prompt-injection attacks in English, Hinglish and Hindi. Provenance tracking + a policy engine check every tool call before it runs, with no extra LLM call.</p>
+        <dl class="pc-facts"><div><dt>AgentDojo</dt><dd>Attack success 62.8% → 2.2%</dd></div><div><dt>Real agent</dt><dd>Hijacked 15/47 → 0/47 (Qwen2.5-7B)</dd></div><div><dt>Speed</dt><dd>0.14 ms per decision</dd></div></dl>
+        <div class="stack"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">MCP</span><span class="chip">CI + Docker</span></div>
+        <a class="pc-code" href="https://github.com/Rohansharma52/AgentShield---Agentic-AI" target="_blank" rel="noopener">View code on GitHub <span>↗</span></a>
+      </article>
+      <article class="card pc">
+        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/></svg></span><span class="pc-no">02</span></div>
+        <span class="kind">Smart India Hackathon 2026</span>
+        <h3>NYAYA SETU</h3>
+        <p>A complaint-tracking platform for AICTE bureaus: fuzzy identity resolution across Hindi names and acronyms, overlap and conflict detection between bureaus, SLA alerts and reports.</p>
+        <dl class="pc-facts"><div><dt>Scale</dt><dd>Load-tested to 50,000 cases</dd></div><div><dt>Backend</dt><dd>FastAPI · PostgreSQL</dd></div><div><dt>Frontend</dt><dd>React · TypeScript</dd></div></dl>
+        <div class="stack"><span class="chip">RapidFuzz</span><span class="chip">SQLAlchemy</span><span class="chip">pytest</span><span class="chip">Docker</span></div>
+        <a class="pc-code" href="https://github.com/Rohansharma52/NYAYA-SETU" target="_blank" rel="noopener">View code on GitHub <span>↗</span></a>
+      </article>
+      <article class="card pc">
+        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2M8.5 11l1.8 1.8L14 9"/></svg></span><span class="pc-no">03</span></div>
         <span class="kind">Research · Team lead</span>
         <h3>TruthLens AI</h3>
         <p>Multimodal fake-news and deepfake detection with RAG — checks text claims, out-of-context images and manipulated video. Open-source models through Ollama, trained on Kaggle T4 ×2.</p>
@@ -738,21 +756,21 @@ footer nav a:hover{color:var(--ink)}
         <div class="stack"><span class="chip">RAG</span><span class="chip">Deepfakes</span><span class="chip">Ollama</span><span class="chip">Kaggle GPUs</span></div>
       </article>
       <article class="card pc">
-        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.6 3 8.4 7 10 4-1.6 7-5.4 7-10V6z"/><path d="M12 8v4M12 15.5v.01"/></svg></span><span class="pc-no">02</span></div>
-        <span class="kind">Safety · Solo build</span>
+        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.6 3 8.4 7 10 4-1.6 7-5.4 7-10V6z"/><path d="M12 8v4M12 15.5v.01"/></svg></span><span class="pc-no">04</span></div>
+        <span class="kind">Safety · Prototype</span>
         <h3>KAWACH</h3>
-        <p>A women's safety app with SOS alerts, live location tracking and emergency SMS. Voice-triggered SOS and AI-based risk alerts cut the time it takes to raise an emergency.</p>
-        <dl class="pc-facts"><div><dt>Trigger</dt><dd>Voice command or one tap</dd></div><div><dt>Sends</dt><dd>Live location + SMS to contacts</dd></div><div><dt>Smart</dt><dd>AI-based risk alerts</dd></div></dl>
-        <div class="stack"><span class="chip">Live location</span><span class="chip">Voice SOS</span><span class="chip">AI alerts</span></div>
+        <p>A React Native women's safety app. One tap sends an SOS text with your live Google Maps location to a trusted contact, with quick-call, travel-mode and fake-call screens. Voice-triggered SOS is designed but not wired up yet.</p>
+        <dl class="pc-facts"><div><dt>Trigger</dt><dd>One tap</dd></div><div><dt>Sends</dt><dd>GPS location link by SMS</dd></div><div><dt>Built with</dt><dd>React Native · TypeScript</dd></div></dl>
+        <div class="stack"><span class="chip">React Native</span><span class="chip">Geolocation</span><span class="chip">Zustand</span></div>
         <a class="pc-code" href="https://github.com/Rohansharma52/KAWACH" target="_blank" rel="noopener">View code on GitHub <span>↗</span></a>
       </article>
       <article class="card pc">
-        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span><span class="pc-no">03</span></div>
-        <span class="kind">AgriTech · Solo build</span>
-        <h3>KrishiMitra</h3>
-        <p>An ML crop recommendation system trained on soil and environmental data, with the full Python pipeline from preprocessing and training to prediction.</p>
-        <dl class="pc-facts"><div><dt>Input</dt><dd>Soil + environmental readings</dd></div><div><dt>Output</dt><dd>Best crop to grow</dd></div><div><dt>Pipeline</dt><dd>Clean → train → predict</dd></div></dl>
-        <div class="stack"><span class="chip">Python</span><span class="chip">ML pipeline</span><span class="chip">Soil data</span></div>
+        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span><span class="pc-no">05</span></div>
+        <span class="kind">AgriTech · Team project</span>
+        <h3>Krishi Mitra</h3>
+        <p>A multilingual farming assistant (8 Indian languages): Gemini answers through a serverless proxy with key rotation and rate limiting, live mandi prices from data.gov.in with caching and an MSP fallback, a scheme finder and OTP login.</p>
+        <dl class="pc-facts"><div><dt>Languages</dt><dd>8 Indian languages</dd></div><div><dt>Data</dt><dd>Live mandi prices · data.gov.in</dd></div><div><dt>Live</dt><dd><a href="https://sahayak-ai-sandy.vercel.app" target="_blank" rel="noopener">sahayak-ai-sandy.vercel.app ↗</a></dd></div></dl>
+        <div class="stack"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Gemini</span><span class="chip">Vercel</span></div>
         <a class="pc-code" href="https://github.com/Rohansharma52/KrishiMitra" target="_blank" rel="noopener">View code on GitHub <span>↗</span></a>
       </article>
     </div>
@@ -898,7 +916,7 @@ footer nav a:hover{color:var(--ink)}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
 <script>
 /* ===== Your links: paste real URLs here (empty = hidden) ===== */
-const LINKS = { github: "https://github.com/Rohansharma52", linkedin: "https://www.linkedin.com/in/rohan-sharma-60358a2b6", resume: "Rohan_Sharma_Resume_web.pdf", email: "rohan.2428cseaiml152@kiet.edu" };
+const LINKS = { github: "https://github.com/Rohansharma52", linkedin: "https://www.linkedin.com/in/rohan-sharma-profile", resume: "Rohan_Sharma_Resume_web.pdf", email: "rohan.2428cseaiml152@kiet.edu" };
 
 (function () {
   // links
