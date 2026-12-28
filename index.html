@@ -490,6 +490,7 @@ footer nav a:hover{color:var(--ink)}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .intro .lede .w{opacity:1}
 }
+@media(min-width:900px){.pgrid{grid-template-columns:repeat(2,1fr)!important}.pgrid>.card{grid-column:auto!important}}
 </style>
 </head>
 <body>
@@ -756,17 +757,8 @@ footer nav a:hover{color:var(--ink)}
         <div class="stack"><span class="chip">RAG</span><span class="chip">Deepfakes</span><span class="chip">Ollama</span><span class="chip">Kaggle GPUs</span></div>
       </article>
       <article class="card pc">
-        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.6 3 8.4 7 10 4-1.6 7-5.4 7-10V6z"/><path d="M12 8v4M12 15.5v.01"/></svg></span><span class="pc-no">04</span></div>
-        <span class="kind">Safety · Prototype</span>
-        <h3>KAWACH</h3>
-        <p>A React Native women's safety app. One tap sends an SOS text with your live Google Maps location to a trusted contact, with quick-call, travel-mode and fake-call screens. Voice-triggered SOS is designed but not wired up yet.</p>
-        <dl class="pc-facts"><div><dt>Trigger</dt><dd>One tap</dd></div><div><dt>Sends</dt><dd>GPS location link by SMS</dd></div><div><dt>Built with</dt><dd>React Native · TypeScript</dd></div></dl>
-        <div class="stack"><span class="chip">React Native</span><span class="chip">Geolocation</span><span class="chip">Zustand</span></div>
-        <a class="pc-code" href="https://github.com/Rohansharma52/KAWACH" target="_blank" rel="noopener">View code on GitHub <span>↗</span></a>
-      </article>
-      <article class="card pc">
-        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span><span class="pc-no">05</span></div>
-        <span class="kind">AgriTech · Team project</span>
+        <div class="pc-top"><span class="pc-ic"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span><span class="pc-no">04</span></div>
+        <span class="kind">AgriTech · Solo project</span>
         <h3>Krishi Mitra</h3>
         <p>A farming assistant in 8 Indian languages. A 3.5 MB leaf-disease model runs on the phone through a 5 KB WebAssembly engine, with Gemini when it is not sure. It also gives FAO-56 watering advice, live mandi prices and weather, and matches farmers with government schemes.</p>
         <dl class="pc-facts"><div><dt>Leaf model</dt><dd>82.6% on unseen field photos of six crops</dd></div><div><dt>Tests</dt><dd>122 unit, 15 browser, in CI</dd></div><div><dt>Live</dt><dd><a href="https://sahayak-ai-sandy.vercel.app" target="_blank" rel="noopener">sahayak-ai-sandy.vercel.app ↗</a></dd></div></dl>
